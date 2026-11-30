@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T02:25:42.653Z",
-  "inventory": 2249,
+  "generatedAt": "2026-11-30T12:02:10.367Z",
+  "inventory": 2252,
   "mapped": 1913,
-  "outside": 336,
+  "outside": 339,
   "filter": "AI Playwright Automation = Automated, excluding Minifrac and Depro",
   "pipelineUrl": "https://dev.azure.com/Stratagen/Live%20Plus/_build?definitionId=288",
   "runs": [
